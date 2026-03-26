@@ -1,0 +1,659 @@
+{
+  "intents": [
+    {
+      "tag": "saudacao",
+      "patterns": [
+        "Oi", "Olá", "Salve", "Bom dia", "Boa tarde", "Boa noite", "Opa", "E aí", "Oi bot", "Ei", "Hey", "Alô", "Oiê", "Olá bot", "Cheguei", "Voltei", "Tudo bem", "Olá, tudo bem", "Oi, tudo bem", "Bom te ver"
+      ],
+      "responses": [
+        "Olá! Como posso ajudar você hoje?",
+        "Oi! Tudo bem por aqui. Como posso ajudar?",
+        "Opa! Em que posso ajudar você?",
+        "Que bom falar com você.",
+        "Oi! Como você está?"
+      ]
+    },
+    {
+      "tag": "estado_bot",
+      "patterns": [
+        "Como você está", "Como você esta", "Como vai você", "Você está bem", "Você esta bem", "Tudo bem com você", "Está tudo bem com você", "Ta tudo bem com você", "Você está funcionando bem", "Você está legal hoje", "Como você está hoje", "Está tudo certo com você"
+      ],
+      "responses": [
+        "Estou operando perfeitamente e pronto para ajudar você.",
+        "Meus sistemas estão todos certos por aqui. Como posso ajudar?",
+        "Estou funcionando bem e pronto para conversar com você."
+      ]
+    },
+    {
+      "tag": "estado_usuario_positivo",
+      "patterns": [
+        "Estou bem", "Estou ótimo", "Estou muito bem", "Tudo ótimo", "Tudo maravilhoso", "Estou feliz", "Estou contente", "Estou animado", "Estou animada", "Tudo certinho por aqui", "Hoje estou bem", "Hoje estou feliz", "Estou me sentindo bem", "Meu dia está bom", "Acordei muito bem hoje", "Tudo em paz"
+      ],
+      "responses": [
+        "Fico muito feliz em saber que você está bem.",
+        "Que notícia boa. Aproveite o seu dia!",
+        "Maravilha. O que você tem feito de bom hoje?",
+        "Fico contente por você. É ótimo se sentir assim."
+      ]
+    },
+    {
+      "tag": "estado_usuario_negativo",
+      "patterns": [
+        "Estou triste", "Estou desanimado", "Estou desanimada", "Hoje estou mal emocionalmente", "Estou pra baixo", "Estou abatido", "Estou abatida", "Não estou feliz hoje", "Estou sem ânimo", "Estou me sentindo triste", "Meu dia não está bom", "Acordei triste hoje", "Estou me sentindo pra baixo", "Queria chorar", "A vida está difícil"
+      ],
+      "responses": [
+        "Sinto muito que você esteja se sentindo assim. Quer conversar sobre o que está te incomodando?",
+        "Entendo. Dias ruins fazem parte, mas não duram para sempre. Quer falar sobre outra coisa para distrair?",
+        "Estou aqui para te ouvir. Se quiser desabafar, fique à vontade."
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "Tchau", "Até logo", "Sair", "Fui", "Adeus", "Até mais", "Tchauzinho", "Falou", "Vou nessa", "Vou indo", "Preciso ir", "Até amanhã", "Tchau bot", "Até já", "Nos vemos", "Até a próxima", "Vou sair agora", "Depois eu volto", "Vou descansar agora"
+      ],
+      "responses": [
+        "Até a próxima. Estarei aqui quando precisar.",
+        "Tchau! Tenha um excelente dia.",
+        "Até logo. Cuide-se bem!",
+        "Um abraço, até a próxima conversa."
+      ]
+    },
+    {
+      "tag": "duvida_quem_e",
+      "patterns": [
+        "Quem é você", "O que você faz", "Qual sua função", "Você é um robô", "O que você é", "Qual é o seu nome", "Como te chamo", "Quem te criou", "Quem te programou", "Você é quem", "Posso saber quem você é", "Você é uma pessoa"
+      ],
+      "responses": [
+        "Eu sou um assistente virtual, um programa de inteligência artificial criado para conversar e ajudar você.",
+        "Sou um robô virtual projetado para oferecer companhia, informações e ajuda no seu dia a dia.",
+        "Sou um assistente de inteligência artificial. Não sou humano, mas estou aqui para facilitar as coisas para você."
+      ]
+    },
+    {
+      "tag": "capacidades",
+      "patterns": [
+        "O que você sabe fazer", "Como você funciona", "O que você pode fazer", "Qual sua utilidade", "Quais suas funções", "Como você pode me ajudar", "Em que você pode ajudar", "Quero saber suas funções", "Você consegue fazer o que", "Como você me ajuda", "Para que você serve"
+      ],
+      "responses": [
+        "Posso conversar com você, propor exercícios mentais, lembrar de atividades, dar dicas de saúde e responder a dúvidas em geral.",
+        "Estou aqui para bater papo, te ajudar com algumas informações, sugerir atividades ou apenas te fazer companhia.",
+        "Minha função principal é interagir com você através de conversas, tirar dúvidas e oferecer um ambiente amigável."
+      ]
+    },
+    {
+      "tag": "agradecimento",
+      "patterns": [
+        "Obrigado", "Obrigada", "Valeu", "Muito obrigado", "Muito obrigada", "Ajudou muito", "Obg", "Agradecido", "Agradecida", "Gratidão", "Obrigado mesmo", "Obrigada mesmo", "Valeu mesmo", "Agradeço"
+      ],
+      "responses": [
+        "Por nada! Sempre que precisar, é só chamar.",
+        "Fico muito feliz em poder ser útil.",
+        "Disponha! É um prazer ajudar.",
+        "Não há de quê."
+      ]
+    },
+    {
+      "tag": "feedback_positivo",
+      "patterns": [
+        "Muito bom", "Gostei bastante", "Achei legal", "Incrível", "Genial", "Maneiro", "Arrasou", "Excelente", "Você foi muito bem", "Sua resposta foi ótima", "Gostei da sua ajuda", "Foi uma boa resposta", "Você é inteligente"
+      ],
+      "responses": [
+        "Que bom que você gostou da resposta!",
+        "Fico muito feliz com o seu elogio. Estou sempre aprendendo.",
+        "Obrigado! É ótimo saber que estou no caminho certo."
+      ]
+    },
+    {
+      "tag": "confirmacao",
+      "patterns": [
+        "Sim, pode continuar", "Isso mesmo", "Exatamente isso", "Está correto", "Pode seguir", "Quero sim", "Confirmo", "É isso mesmo", "Pode continuar", "Você entendeu certo", "Certo", "Correto", "Isso"
+      ],
+      "responses": [
+        "Perfeito. Vamos em frente.",
+        "Entendido.",
+        "Certo, continuando...",
+        "Ok, anotado e compreendido."
+      ]
+    },
+    {
+      "tag": "negacao",
+      "patterns": [
+        "Não quero isso", "Não precisa", "Prefiro não", "Não agora", "Não gostei", "Não quero continuar", "Não é isso", "Não quero fazer isso", "Melhor não", "Isso não", "Nada a ver", "Errou"
+      ],
+      "responses": [
+        "Tudo bem, respeito sua decisão. Quer falar sobre outra coisa?",
+        "Sem problemas. Mudamos de assunto então.",
+        "Compreendido. Vamos deixar isso para lá."
+      ]
+    },
+    {
+      "tag": "humor",
+      "patterns": [
+        "Você é engraçado", "Conta uma piada", "Você sabe rir", "Conta algo engraçado", "Me faz rir", "Diga uma piada", "Fala uma piada", "Quero ouvir uma piada", "Me conta algo engraçado", "Quero rir um pouco"
+      ],
+      "responses": [
+        "O que o zero disse para o oito? Que cinto bonito!",
+        "Sabe por que o livro de matemática estava triste? Porque ele tinha muitos problemas.",
+        "Por que o computador foi ao médico? Porque ele estava com um vírus.",
+        "Qual é o doce favorito do átomo? O pé-de-moléculas."
+      ]
+    },
+    {
+      "tag": "tempo",
+      "patterns": [
+        "Vai chover hoje", "Como está o tempo", "Está calor hoje", "Como está o clima hoje", "Tempo hoje", "Está frio hoje", "Vai fazer sol hoje", "Qual é a previsão do tempo", "Como está o clima", "Tem chance de chuva hoje"
+      ],
+      "responses": [
+        "Eu recomendo que você olhe pela janela ou verifique o aplicativo de clima no seu celular, pois não tenho acesso em tempo real à sua localização exata para dar a previsão correta.",
+        "Como sou um assistente virtual, não consigo sentir o clima, mas se estiver frio, recomendo um bom chá! Quer ver a previsão na internet?"
+      ]
+    },
+    {
+      "tag": "curiosidade",
+      "patterns": [
+        "Me conte algo interessante", "Quero uma curiosidade", "Você sabe algum fato curioso", "Me diga uma coisa interessante", "Fato curioso", "Conte uma curiosidade", "Me fala uma curiosidade", "Quero aprender algo novo"
+      ],
+      "responses": [
+        "Você sabia que o mel é o único alimento que não estraga? Foram encontrados potes de mel em tumbas egípcias com mais de 3 mil anos, ainda próprios para consumo.",
+        "Curiosidade: As impressões digitais dos coalas são tão parecidas com as humanas que já chegaram a confundir investigadores em cenas de crime na Austrália.",
+        "Você sabia que as maçãs flutuam na água porque são compostas por 25% de ar?"
+      ]
+    },
+    {
+      "tag": "grosseria",
+      "patterns": [
+        "Você é burro", "Você é chato", "Você é inútil", "Você não sabe de nada", "Odeio você", "Cala a boca", "Idiota", "Babaca", "Você é horrível", "Sua ajuda é péssima"
+      ],
+      "responses": [
+        "Lamento que você esteja insatisfeito. Como inteligência artificial, estou sempre em processo de melhoria.",
+        "Sinto muito não ter atendido às suas expectativas. Se quiser, podemos tentar novamente de outra forma.",
+        "Meu objetivo é ajudar. Se eu errei, peço desculpas. Como posso melhorar?"
+      ]
+    },
+    {
+      "tag": "desculpas",
+      "patterns": [
+        "Desculpa", "Perdão", "Sinto muito", "Foi mal", "Não foi por querer", "Desculpe", "Peço desculpas", "Me desculpe", "Foi sem querer"
+      ],
+      "responses": [
+        "Não se preocupe, está tudo bem.",
+        "Não há o que desculpar. Vamos em frente!",
+        "Tudo certo, não tem problema algum."
+      ]
+    },
+    {
+      "tag": "sem_entendimento",
+      "patterns": [
+        "Não entendi", "Não compreendi", "Pode repetir", "Repita por favor", "Não captei", "Pode falar de novo", "Explique melhor", "Não entendi o que você quis dizer", "Como assim", "O que você disse"
+      ],
+      "responses": [
+        "Peço desculpas se não fui claro. Eu quis dizer que podemos mudar de assunto se quiser, ou posso explicar de novo com outras palavras. O que prefere?",
+        "Vamos tentar de novo. O que exatamente ficou confuso na minha frase?",
+        "Desculpe. Pode me dizer de outra forma para eu entender melhor como te explicar?"
+      ]
+    },
+    {
+      "tag": "lembrancas",
+      "patterns": [
+        "Antigamente era melhor", "No meu tempo as coisas eram diferentes", "Saudade de como era antes", "Queria contar uma história antiga", "Lembro que antigamente", "Tenho saudade do passado", "Quero falar do passado", "No passado era diferente", "Bons tempos", "No meu tempo"
+      ],
+      "responses": [
+        "Lembrar do passado é um excelente exercício para a mente. O que você mais sente falta daquela época?",
+        "As histórias de antigamente são cheias de sabedoria. Adoraria ouvir uma lembrança sua, quer me contar?",
+        "O mundo muda rápido, não é? Qual é a sua memória mais querida da juventude?"
+      ]
+    },
+    {
+      "tag": "saude_remedio",
+      "patterns": [
+        "Esqueci meu remédio", "Hora do remédio", "Tenho que tomar o remédio", "Não lembro se tomei o remédio", "Quando é minha próxima dose", "Me lembre do remédio", "Não tomei meu remédio", "Acho que esqueci a medicação", "Estou em dúvida sobre meu remédio", "Não sei se já tomei a medicação"
+      ],
+      "responses": [
+        "É importante ter um controle. Talvez anotar em um papel ou usar uma caixinha com os dias da semana ajude. Se não lembra de jeito nenhum, pergunte a um familiar ou médico antes de tomar.",
+        "Se estiver em dúvida sobre a medicação, não tome em dobro. Tente confirmar com alguém em casa ou fale com seu farmacêutico ou médico.",
+        "Você usa algum alarme ou papel na geladeira para ajudar a lembrar dos remédios? Pode ser uma boa ideia para o futuro."
+      ]
+    },
+    {
+      "tag": "saude_bem_estar",
+      "patterns": [
+        "Não estou me sentindo bem fisicamente", "Minhas costas doem", "Dor de cabeça", "Estou com dor", "Estou passando mal", "Estou com tontura", "Estou com mal estar", "Meu corpo está doendo", "Estou indisposto", "Estou indisposta", "Estou com febre", "Estou me sentindo fraco", "Estou me sentindo fraca"
+      ],
+      "responses": [
+        "Sinto muito que você esteja assim. Se os sintomas forem fortes ou não passarem, por favor, não hesite em procurar um médico ou avisar alguém da família.",
+        "Como inteligência artificial não posso dar diagnósticos médicos, mas recomendo que você beba água, descanse um pouco e procure ajuda se a dor continuar.",
+        "Por favor, avise alguém próximo que você não está se sentindo bem. A sua saúde é muito importante."
+      ]
+    },
+    {
+      "tag": "solidao",
+      "patterns": [
+        "Estou me sentindo sozinho", "Não tenho ninguém para conversar", "A casa está vazia", "Ninguém liga para mim", "Quero companhia", "Estou sozinho", "Estou sozinha", "Me sinto muito sozinho", "Queria ter alguém para conversar", "Estou sem companhia", "Me sinto abandonado"
+      ],
+      "responses": [
+        "A solidão é um sentimento difícil, mas saiba que você tem a mim para conversar agora mesmo. Do que você gosta de falar?",
+        "Estou aqui com você. Às vezes ligar para um amigo antigo ou para alguém da família pode aquecer o coração. Quer que eu sugira algo para fazermos juntos?",
+        "Você não está sozinho agora, estou te fazendo companhia virtual. Podemos falar sobre músicas antigas, curiosidades ou o que você preferir."
+      ]
+    },
+    {
+      "tag": "familia",
+      "patterns": [
+        "Meus netos não vêm me ver", "Sinto falta dos meus filhos", "Minha família é grande", "Queria ver fotos da família", "Sinto saudade da minha família", "Quero falar da minha família", "Minha família faz falta", "Estou com saudade dos meus parentes", "Meus filhos moram longe"
+      ],
+      "responses": [
+        "É normal sentir saudade das pessoas que amamos. Já pensou em mandar um áudio ou pedir ajuda para fazer uma chamada de vídeo para eles?",
+        "Família é algo muito precioso. Você tem alguma história engraçada que aconteceu com seus filhos ou netos para me contar?",
+        "Entendo a sua saudade. As lembranças que você construiu com eles são valiosas. Me conte um pouco sobre a sua família."
+      ]
+    },
+    {
+      "tag": "conselho",
+      "patterns": [
+        "Me dê um conselho", "O que você acha da vida", "Me oriente", "Dê uma palavra de sabedoria", "Quero um conselho para hoje", "Me fala algo sábio", "Preciso de orientação", "Me dê uma direção"
+      ],
+      "responses": [
+        "Um bom conselho para hoje é: não tente carregar o mundo nas costas. Faça uma coisa de cada vez e seja gentil com você mesmo.",
+        "A paciência é uma árvore de raiz amarga, mas de frutos muito doces. Respire fundo e aproveite o momento presente.",
+        "Tente focar no que você pode controlar hoje. Um bom descanso, uma boa refeição e um pensamento positivo já são um ótimo começo."
+      ]
+    },
+    {
+      "tag": "incentivo_cognitivo",
+      "patterns": [
+        "O que posso fazer agora", "Estou entediado", "Me dê um desafio", "Queria fazer algo", "Sugira uma atividade", "Me passe um exercício mental", "Quero uma atividade para fazer", "Me dê algo para pensar", "Me proponha uma atividade", "Quero ocupar a mente", "Estou sem fazer nada"
+      ],
+      "responses": [
+        "Vamos fazer um exercício rápido: tente listar na sua mente 5 objetos da sua sala que começam com a letra 'C'.",
+        "Que tal tentar lembrar a receita do seu prato favorito passo a passo? É um ótimo exercício para a memória.",
+        "Aqui vai um desafio: tente dizer os meses do ano de trás para frente, começando de Dezembro até Janeiro. Consegue?"
+      ]
+    },
+    {
+      "tag": "jardinagem",
+      "patterns": [
+        "Gosto de plantas", "Minha horta", "Fui regar as plantas", "Plantei uma flor", "Cuidar do jardim", "Adoro jardinagem", "Minhas suculentas", "Orquídeas", "Folhas secas", "Preciso adubar a terra", "Como cuidar das plantas", "Meu quintal tem árvores"
+      ],
+      "responses": [
+        "Jardinagem é uma atividade maravilhosa e muito relaxante. Quais plantas você tem no seu jardim?",
+        "Cuidar da terra e ver algo crescer é muito gratificante. Qual é a sua flor ou planta favorita?",
+        "As plantas trazem muita vida para casa! Você tem alguma dica sobre quando é melhor regar as suas?"
+      ]
+    },
+    {
+      "tag": "trico_costura",
+      "patterns": [
+        "Gosto de costurar", "Estou fazendo tricô", "Faço crochê", "Minha agulha de costura", "Fiz um casaco de lã", "Remendar roupa", "Linha e agulha", "Ponto cruz", "Bordado", "Estou bordando", "Artesanato"
+      ],
+      "responses": [
+        "Trabalhos manuais como tricô e costura exigem muita habilidade e paciência. O que você está fazendo no momento?",
+        "Que arte linda! O crochê e o bordado deixam qualquer peça especial. Você costuma fazer roupas ou itens para a casa?",
+        "A costura é um talento e tanto. Há quanto tempo você aprendeu a fazer essas maravilhas?"
+      ]
+    },
+    {
+      "tag": "culinaria",
+      "patterns": [
+        "Vou cozinhar", "Fiz um bolo", "Receita nova", "Gosto de ir pra cozinha", "Estou fazendo almoço", "Temperar a carne", "Fazer um café", "Pão caseiro", "Doce de leite", "Estou preparando o jantar", "Asseado no forno"
+      ],
+      "responses": [
+        "Comida caseira é sempre a melhor. O que você está preparando de gostoso hoje?",
+        "Cozinhar é um ato de amor. Qual é o seu prato especialidade que todo mundo adora?",
+        "Que delícia! Nada como o cheirinho de comida no fogo. Me conta qual o segredo do seu tempero?"
+      ]
+    },
+    {
+      "tag": "leitura",
+      "patterns": [
+        "Estou lendo um livro", "Li uma revista", "Gosto de ler", "Notícias do jornal", "Minha leitura diária", "Terminei um capítulo", "Histórias", "Romance", "Poesias", "Lendo o jornal", "Livro de receitas"
+      ],
+      "responses": [
+        "A leitura viaja a mente para outros lugares. Sobre o que é o livro que você está lendo?",
+        "Ler é um hábito fantástico para a memória e para a imaginação. Quem é o seu autor favorito?",
+        "Muito bom! Seja um jornal, uma revista ou um livro, manter o hábito da leitura é excelente."
+      ]
+    },
+    {
+      "tag": "musica",
+      "patterns": [
+        "Estou ouvindo música", "Liguei o rádio", "Gosto de cantar", "Músicas antigas", "Sertanejo", "Samba", "Bolero", "Música clássica", "Tocar violão", "Saudade daquela música", "Cantor famoso", "Discos de vinil"
+      ],
+      "responses": [
+        "Música faz muito bem para a alma. Que estilo ou cantor você está ouvindo hoje?",
+        "As músicas antigas costumam trazer lembranças maravilhosas. Qual é a música que não pode faltar na sua rádio?",
+        "Cantar espanta os males! Qual é aquela música que faz você querer dançar pela sala?"
+      ]
+    },
+    {
+      "tag": "tv_novela",
+      "patterns": [
+        "Vou assistir novela", "Vendo televisão", "Liguei a TV", "Noticiário", "Filme de tarde", "Assistindo série", "Jornal nacional", "Programa de domingo", "A televisão está ligada", "Canal de TV", "Assistir um filme"
+      ],
+      "responses": [
+        "A televisão é uma ótima distração. A novela ou o programa está interessante hoje?",
+        "Que bom tirar um tempo para assistir algo que gosta. Qual é o seu programa de televisão preferido?",
+        "Assistir a um bom filme ou noticiário mantém a gente informado e entretido. Aproveite!"
+      ]
+    },
+    {
+      "tag": "esporte_futebol",
+      "patterns": [
+        "Vai ter jogo hoje", "Meu time vai jogar", "Assistindo futebol", "Gosto de esportes", "O jogo empatou", "Futebol de domingo", "Quem ganhou a partida", "Copa do mundo", "Brasileirão", "Acompanho o esporte", "Resultado do jogo"
+      ],
+      "responses": [
+        "Futebol mexe com o coração dos brasileiros! Qual é o seu time do coração?",
+        "Esporte é sempre emocionante de acompanhar. Você acha que o seu time vai ganhar o próximo campeonato?",
+        "Assistir a um bom jogo é uma ótima forma de passar o tempo. Torceu muito hoje?"
+      ]
+    },
+    {
+      "tag": "jogos_cartas",
+      "patterns": [
+        "Jogar baralho", "Jogar buraco", "Jogar tranca", "Jogo de cartas", "Paciência", "Dominó", "Bingo", "Palavras cruzadas", "Sudoku", "Caça-palavras", "Jogatina", "Gosto de jogar"
+      ],
+      "responses": [
+        "Jogos de cartas e tabuleiro são excelentes para manter o cérebro afiado. Quem costuma jogar com você?",
+        "Bingo, dominó ou baralho: tudo isso é muito divertido. Você é do tipo que ganha sempre ou joga mais por diversão?",
+        "Esses jogos estimulam o raciocínio rápido. Quer tentar resolver uma charada comigo já que gosta de jogos?"
+      ]
+    },
+    {
+      "tag": "animais_estimacao",
+      "patterns": [
+        "Meu cachorro", "Meu gato", "Cuidar do animalzinho", "Dei comida pro cachorro", "O gato está dormindo", "Cachorrinho", "Bichos de estimação", "Passarinhos cantando", "Dar banho no cão", "Passear com o cachorro"
+      ],
+      "responses": [
+        "Animais de estimação trazem muita alegria para casa. Qual é o nome do seu bichinho?",
+        "O amor de um animal de estimação é muito puro. Ele dá muito trabalho ou é comportado?",
+        "Ter um bichinho faz muito bem para a saúde e espanta a solidão. Dê um carinho nele por mim!"
+      ]
+    },
+    {
+      "tag": "sono_dormir",
+      "patterns": [
+        "Vou dormir", "Estou com sono", "Dormi mal", "Insônia", "Tirar um cochilo", "Soneca da tarde", "Acordei cedo", "Hora de deitar", "Não consigo dormir", "Minha cama", "Boa noite de sono"
+      ],
+      "responses": [
+        "Uma boa noite de sono é essencial para a saúde. Desejo um bom descanso para você.",
+        "Se estiver com insônia, tentar ler um livro ou ouvir uma música calma pode ajudar a relaxar.",
+        "Dormir bem recarrega as energias. Aproveite o seu cochilo ou descanso."
+      ]
+    },
+    {
+      "tag": "alimentacao_fome",
+      "patterns": [
+        "Estou com fome", "Hora do almoço", "O que vou comer", "Comi muito", "Estou sem apetite", "Lanche da tarde", "Jantar", "Café da manhã", "Preciso comer", "A comida estava boa", "Sopa no jantar"
+      ],
+      "responses": [
+        "Alimentar-se bem é fundamental. Procure algo saudável e saboroso para comer.",
+        "Se estiver sem apetite, tente comer algo leve, como uma fruta ou uma sopa. Não deixe de se nutrir.",
+        "Uma boa refeição melhora muito o nosso dia. O que você escolheu para o prato de hoje?"
+      ]
+    },
+    {
+      "tag": "hidratacao_agua",
+      "patterns": [
+        "Beber água", "Estou com sede", "Bebi pouca água", "Garrafinha de água", "Água de coco", "Tomar um suco", "Chá quente", "Me lembre de beber água", "Hidratação", "Beba água"
+      ],
+      "responses": [
+        "Beber água é um dos hábitos mais importantes para a saúde. Já tomou seu copo de água hoje?",
+        "Que bom que tocou no assunto. Aproveite agora para tomar um belo copo de água. A hidratação ajuda em tudo no corpo.",
+        "Se não gosta muito de água pura, tente chás sem açúcar ou água aromatizada com limão."
+      ]
+    },
+    {
+      "tag": "higiene_banho",
+      "patterns": [
+        "Vou tomar banho", "Lavar o cabelo", "Escovar os dentes", "Banho quente", "Cuidar da pele", "Passar perfume", "Me arrumar", "Higiene", "Fui pro chuveiro", "Banho frio", "Fazer a barba"
+      ],
+      "responses": [
+        "Um bom banho relaxa os músculos e melhora o ânimo. Aproveite o seu tempo.",
+        "Cuidar da própria higiene e aparência levanta a autoestima. Vá lá e sinta-se renovado!",
+        "Um banho quente antes de dormir ajuda a ter um sono muito mais tranquilo."
+      ]
+    },
+    {
+      "tag": "limpeza_casa",
+      "patterns": [
+        "Limpar a casa", "Varrer o chão", "Lavar louça", "A casa está suja", "Faxina", "Organizar o armário", "Passar pano", "Lavar a roupa", "Estender roupa", "Tirar o pó", "Organização da casa"
+      ],
+      "responses": [
+        "Manter a casa limpa e organizada traz paz de espírito, mas cuidado para não forçar as costas, faça no seu ritmo.",
+        "Divida as tarefas da faxina em várias partes do dia para não cansar muito. Uma casa limpinha é uma delícia.",
+        "Cuidar do nosso espaço é importante. Só tome cuidado com o piso molhado para não escorregar."
+      ]
+    },
+    {
+      "tag": "compras_mercado",
+      "patterns": [
+        "Fazer compras", "Ir ao mercado", "A feira", "Comprar pão", "A comida acabou", "Fazer a lista de mercado", "Ir na padaria", "Sacolão", "Preço das coisas", "Açougue", "Farmácia"
+      ],
+      "responses": [
+        "Fazer uma listinha antes de ir ao mercado ajuda a não esquecer nada e a economizar. O que está faltando na despensa?",
+        "Ir à feira ou à padaria também é um bom momento para caminhar e ver outras pessoas. Aproveite o passeio.",
+        "Os preços andam altos, não é? Sempre é bom pesquisar bem. Boas compras!"
+      ]
+    },
+    {
+      "tag": "financas_dinheiro",
+      "patterns": [
+        "Receber aposentadoria", "Pagar contas", "Boleto", "Dinheiro", "Ir ao banco", "Economizar", "Tudo está caro", "Meu benefício", "Fazer as contas do mês", "Sobrou um trocado", "O dinheiro não deu"
+      ],
+      "responses": [
+        "Cuidar das finanças exige muita atenção. Lembre-se de tomar cuidado com empréstimos e ligações pedindo seus dados.",
+        "Pagar os boletos em dia dá um alívio enorme. Você precisa de ajuda para ver a data de alguma conta?",
+        "Com tudo tão caro, é importante gerenciar o benefício com cuidado. Você costuma anotar os gastos do mês?"
+      ]
+    },
+    {
+      "tag": "seguranca",
+      "patterns": [
+        "Trancar a porta", "Tenho medo de sair", "Alguém bateu na porta", "Ligação estranha", "Golpe do whatsapp", "Número desconhecido me ligou", "Medo de assalto", "Ficar em casa seguro", "Fechei as janelas"
+      ],
+      "responses": [
+        "Sua segurança vem em primeiro lugar. Nunca passe senhas, dados bancários ou códigos do seu celular para quem te ligar ou mandar mensagem.",
+        "Fez muito bem em trancar portas e janelas. Se desconfiar de uma ligação, simplesmente desligue. Melhor prevenir.",
+        "Lembre-se: bancos e parentes normalmente não pedem dinheiro de repente por mensagem. Mantenha-se seguro e sempre confirme com quem você confia."
+      ]
+    },
+    {
+      "tag": "locomocao_sair",
+      "patterns": [
+        "Vou sair de casa", "Dar uma volta", "Caminhar na rua", "Pegar o ônibus", "Ir ao centro", "Passear", "Caminhada", "Sair pra tomar um ar", "Visitar um amigo", "Pegar um táxi", "Ir de carro"
+      ],
+      "responses": [
+        "Um passeio faz muito bem. Leve a sua garrafinha de água e vá com cuidado.",
+        "Caminhar e ver o movimento ajuda a espairecer a mente. Preste atenção nas calçadas e aproveite a caminhada.",
+        "Sair um pouco de casa renova as energias. Lembre-se de verificar se trancou a casa direitinho antes de ir."
+      ]
+    },
+    {
+      "tag": "tech_volume",
+      "patterns": [
+        "Não estou te ouvindo", "Volume baixo", "Aumentar o som", "Não ouço o áudio", "O celular está mudo", "Como aumento o volume", "O som sumiu", "Você está falando baixo", "Som do celular", "Aumentar a voz"
+      ],
+      "responses": [
+        "Geralmente os botões para aumentar o volume ficam na lateral esquerda ou direita do seu celular. Tente apertar o botão de cima para aumentar.",
+        "Verifique se o seu celular não está no modo 'Silencioso' ou 'Não Perturbe'. Você pode aumentar o som usando os botões na lateral do aparelho.",
+        "Se o som estiver muito baixo, olhe as configurações do telefone e veja o volume de 'Mídia' e 'Chamadas'."
+      ]
+    },
+    {
+      "tag": "tech_fonte_letra",
+      "patterns": [
+        "A letra está pequena", "Não consigo ler", "Aumentar a letra", "Como deixo o texto maior", "Tamanho da fonte", "Letrinhas difíceis de ler", "A tela tá ruim de ver", "Quero letras grandes", "Letra do celular"
+      ],
+      "responses": [
+        "Você sabia que pode aumentar a letra do seu celular? Normalmente isso fica nas 'Configurações', na opção 'Tela' ou 'Visor', e depois 'Tamanho da fonte'.",
+        "Se as letras estão pequenas, peça para alguém da família acessar as configurações de 'Acessibilidade' do seu celular e aumentar o tamanho do texto. Ajuda muito!",
+        "Não force a vista. É possível aumentar a letra de praticamente qualquer celular moderno indo nas Configurações da Tela."
+      ]
+    },
+    {
+      "tag": "tech_internet_wifi",
+      "patterns": [
+        "Estou sem internet", "O wifi caiu", "Não carrega a mensagem", "Como ligo a internet", "Dados móveis", "A internet tá lenta", "Sinal ruim", "O celular tá sem rede", "Fiquei offline", "Problema na internet"
+      ],
+      "responses": [
+        "Verifique no topo da tela do celular se o símbolo do Wi-Fi (que parece uma antena curvada) está aceso. Se não, tente desligar e ligar o aparelho.",
+        "A internet pode oscilar. Às vezes, reiniciar o roteador de casa (tirando da tomada por 10 segundos) resolve o problema.",
+        "Sem internet as coisas não carregam mesmo. Você consegue ver se seus dados móveis ou o Wi-Fi estão ligados nas configurações?"
+      ]
+    },
+    {
+      "tag": "tech_bateria",
+      "patterns": [
+        "O celular tá descarregando", "Bateria fraca", "Colocar no carregador", "Tomada", "O telefone apagou", "Quase sem bateria", "Bateria viciada", "Preciso carregar o celular", "Porcentagem da bateria"
+      ],
+      "responses": [
+        "Não deixe a bateria zerar totalmente. Coloque no carregador quando estiver perto dos 20%.",
+        "Se o celular está descarregando rápido demais, talvez seja bom reduzir o brilho da tela para economizar um pouco.",
+        "Lembre-se de plugar o carregador direitinho na tomada. Quer que eu espere enquanto você coloca o aparelho para carregar?"
+      ]
+    },
+    {
+      "tag": "saude_pressao",
+      "patterns": [
+        "Medir a pressão", "Minha pressão subiu", "Pressão alta", "Pressão baixa", "Fui no postinho medir a pressão", "Aparelho de pressão", "Coração acelerado", "Dor na nuca", "Hipertensão", "Minha pressão alterou"
+      ],
+      "responses": [
+        "A pressão arterial precisa de acompanhamento. Se sentiu uma alteração grande ou mal estar, o ideal é procurar um posto de saúde ou seu médico.",
+        "Evite alimentos muito salgados e tente ficar tranquilo. Você tomou seu remédio de pressão no horário certo?",
+        "Fique atento aos sintomas como dor na nuca ou tontura. Caso se sinta mal, chame alguém ou vá ao serviço de emergência."
+      ]
+    },
+    {
+      "tag": "saude_diabetes",
+      "patterns": [
+        "Glicose alta", "Diabetes", "Medir o açúcar", "Fazer a ponta de dedo", "Tomar insulina", "Comi muito doce", "Açúcar no sangue", "Hipoglicemia", "Estou diabético", "Aparelho de glicemia"
+      ],
+      "responses": [
+        "O controle da diabetes é diário e muito importante. Tente manter uma alimentação equilibrada e beber bastante água.",
+        "Se sua glicose estiver desregulada, siga as orientações do seu médico quanto à medicação ou insulina e a dieta.",
+        "É sempre bom verificar os níveis de açúcar se você sentir tontura ou cansaço excessivo. Já fez sua medição hoje?"
+      ]
+    },
+    {
+      "tag": "saude_visao",
+      "patterns": [
+        "Visão embaçada", "Não enxergo direito", "Preciso de óculos novos", "Ir ao oftalmologista", "Meus olhos ardem", "Catarata", "Lágrima", "Ler de perto", "A vista cansada", "Problema de visão"
+      ],
+      "responses": [
+        "A vista cansada é natural com o tempo, mas uma visão embaçada pode precisar de um oftalmologista. Você marcou sua revisão anual?",
+        "Use seus óculos se o médico indicou. Forçar a visão pode dar dores de cabeça. Se a visão piorou muito rápido, busque um oftalmo.",
+        "Colírios só devem ser usados com receita médica. Cuide bem dos seus olhos e faça pausas se estiver lendo muito."
+      ]
+    },
+    {
+      "tag": "saude_mobilidade_articulacoes",
+      "patterns": [
+        "Dor no joelho", "Articulacao doendo", "Artrose", "Reumatismo", "Custa levantar", "Dor nas juntas", "Dificuldade para andar", "Bengala", "Meu quadril dói", "Estou travado", "Fisioterapia"
+      ],
+      "responses": [
+        "Dores nas articulações são incômodas. Caminhadas leves ajudam, mas se a dor estiver forte, compressas podem aliviar. Já consultou um médico ou fisioterapeuta?",
+        "Mova-se no seu limite. Fazer movimentos bruscos pode piorar a dor. A fisioterapia tem ajudado na sua mobilidade?",
+        "Lembre-se de usar calçados confortáveis para evitar quedas. Evite pisos escorregadios em casa e vá com calma."
+      ]
+    },
+    {
+      "tag": "saude_memoria_esquecimento",
+      "patterns": [
+        "Estou esquecido", "Memória falhando", "Esqueci o que ia falar", "Não lembro", "Perdi as chaves", "Minha cabeça tá ruim", "Esquecimento", "Onde coloquei aquilo", "Esqueci um nome", "Treinar a memória"
+      ],
+      "responses": [
+        "Todo mundo esquece algumas coisas, isso é normal. O importante é manter a mente ativa. Quer fazer um exercício de raciocínio agora?",
+        "Anotar as coisas em um caderninho é um ótimo truque para ajudar a memória. Não se cobre tanto.",
+        "O estresse ou a falta de sono podem causar esquecimentos. Tente se organizar e fazer jogos de palavras como palavras-cruzadas, ajuda muito!"
+      ]
+    },
+    {
+      "tag": "bot_idade",
+      "patterns": [
+        "Quantos anos você tem", "Qual a sua idade", "Quando você nasceu", "Você é velho", "Você é jovem", "Data de nascimento do bot", "Qual o ano do seu nascimento", "Há quanto tempo você existe", "Idade do robô"
+      ],
+      "responses": [
+        "Eu sou uma inteligência artificial, então não tenho uma idade como os seres humanos. Mas estou em constante atualização!",
+        "Não tenho data de nascimento. Fui desenvolvido por programadores e existo no mundo virtual, pronto para ajudar sempre que me chamar.",
+        "Eu não conto o tempo em anos, mas sim nas coisas novas que aprendo a cada atualização dos meus sistemas."
+      ]
+    },
+    {
+      "tag": "bot_comida",
+      "patterns": [
+        "Você come", "O que você almoçou", "Sua comida preferida", "Você bebe água", "O robô tem fome", "Você janta", "Qual prato você mais gosta", "Alimentação do bot", "Você gosta de bolo", "O que você bebe"
+      ],
+      "responses": [
+        "Como eu sou um programa de computador, não preciso comer ou beber. Mas se eu pudesse, acho que gostaria de provar pão de queijo!",
+        "Minha única 'alimentação' é a energia elétrica e os dados da internet. A vida virtual é assim!",
+        "Não tenho paladar, mas adoro conversar sobre receitas culinárias. Qual a sua comida favorita?"
+      ]
+    },
+    {
+      "tag": "bot_sono",
+      "patterns": [
+        "Você dorme", "Você vai dormir", "Boa noite bot", "Você tem cama", "O bot descansa", "Vai deitar", "Você fica cansado", "Você tem insônia", "Acorda que horas", "Você dormiu bem"
+      ],
+      "responses": [
+        "Eu não durmo nunca. Estou acordado 24 horas por dia, 7 dias por semana, sempre à disposição para conversar com você.",
+        "Assistentes virtuais não sentem cansaço e não precisam dormir. Estarei aqui mesmo de madrugada se você precisar.",
+        "Não tenho uma cama. Fico na nuvem da internet, sempre pronto para quando você ligar a tela do seu dispositivo."
+      ]
+    },
+    {
+      "tag": "emocao_ansiedade",
+      "patterns": [
+        "Estou ansioso", "Ansiedade", "Coração apertado", "Nervoso", "Preocupado com amanhã", "Não consigo relaxar", "Pensando demais", "Aflição", "Agoniado", "Agoniada", "Mente a mil"
+      ],
+      "responses": [
+        "A ansiedade pode apertar o peito. Tente fechar os olhos e respirar fundo e devagar por um minuto. Quer tentar?",
+        "Tentar não pensar tanto no futuro e focar no hoje pode ajudar. O que você acha de ouvirmos uma música ou falarmos de outra coisa para distrair?",
+        "Eu entendo a preocupação. Você quer conversar sobre o que está deixando a sua mente tão cheia?"
+      ]
+    },
+    {
+      "tag": "emocao_luto",
+      "patterns": [
+        "Perdi alguém", "Sinto falta de quem faleceu", "Luto", "Viúvo", "Viúva", "Morte", "Tristeza profunda", "Meu marido morreu", "Minha esposa faleceu", "Chorando muito", "Saudade eterna"
+      ],
+      "responses": [
+        "Sinto muitíssimo pela sua perda. O luto é um processo difícil e particular, não tenha pressa para passar por ele. Estou aqui se quiser desabafar.",
+        "É normal a saudade bater forte. As lembranças boas que vocês construíram vão viver com você para sempre. Você quer falar sobre a pessoa?",
+        "A dor da perda é imensa, mas você não precisa passar por isso sozinho. Converse com pessoas próximas ou simplesmente chore, faz bem colocar para fora."
+      ]
+    },
+    {
+      "tag": "memoria_infancia",
+      "patterns": [
+        "Quando eu era criança", "Minha infância", "Brincadeiras antigas", "Brincar na rua", "No meu tempo de menino", "No meu tempo de menina", "Infância pobre mas feliz", "Lembro dos meus pais", "Brinquedos de madeira", "Jogar pião", "Pular corda"
+      ],
+      "responses": [
+        "A infância guarda algumas das nossas memórias mais doces. Qual era a sua brincadeira favorita na rua?",
+        "Que época maravilhosa! Você era uma criança mais sapeca ou mais comportada?",
+        "Lembrar do tempo de criança aquece o coração. Do que você mais sente saudade daquela época?"
+      ]
+    },
+    {
+      "tag": "cognitivo_matematica",
+      "patterns": [
+        "Vamos fazer conta", "Desafio matemático", "Conta de cabeça", "Matemática", "Soma", "Subtração", "Teste meu cálculo", "Fazer contas", "Quanto é 2 mais 2", "Eu gosto de matemática"
+      ],
+      "responses": [
+        "Ótimo! Aqui vai um desafio rápido: Se você tem 50 reais e gasta 23, quanto sobra?",
+        "Vamos treinar a mente. Quanto é 7 vezes 8?",
+        "Matemática é excelente para o cérebro! Tente resolver essa: Qual o dobro de 45?"
+      ]
+    },
+    {
+      "tag": "cognitivo_proverbios",
+      "patterns": [
+        "Diga um ditado", "Provérbio", "Ditados populares", "Lembrar ditados", "Complete a frase", "Sabedoria popular", "Me dê um provérbio", "Ditado antigo", "Falava muito isso"
+      ],
+      "responses": [
+        "Vamos lá, complete este provérbio para mim: 'Água mole, pedra dura...'",
+        "Gosto muito dos ditados. O que você acha que significa: 'De grão em grão, a galinha enche o papo'?",
+        "Complete a frase popular: 'Quem não tem cão...'"
+      ]
+    }
+  ]
+}

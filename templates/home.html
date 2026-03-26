@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Health</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">AI Health</div>
+
+        <nav>
+            <a href="{{ url_for('index') }}" class="btn-header">Início</a>
+            <a href="{{ url_for('webcam') }}" class ="btn-header">Webcam</a>
+            <a href="{{ url_for('logout') }}" class="btn-header logout">Sair</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Inteligência Artificial para cuidar de quem mais importa</h1>
+                <p>
+                    Nossa tecnologia ajuda idosos a terem mais segurança, saúde e qualidade de vida.
+                </p>
+                <p><strong>Bem-vindo, {{ nome }}!</strong></p>
+            </div>
+
+            <img class="ho-img" src="{{ url_for('static', filename='img/home.jpg') }}" alt="Imagem principal">
+        </section>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Monitoramento</h3>
+                <p>Acompanhamento inteligente da saúde e da rotina do idoso.</p>
+            </div>
+
+            <div class="card">
+                <h3>Assistente Virtual</h3>
+                <p>IA que ajuda com lembretes de remédios e atividades diárias.</p>
+            </div>
+
+            <div class="card">
+                <h3>Segurança</h3>
+                <p>Sistema que alerta familiares em situações de risco.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 AI Health Solutions</p>
+    </footer>
+
+    <button id="chat-toggle" class="chat-toggle" type="button">💬</button>
+
+    <section id="chat-widget" class="chat-widget hidden">
+        <div class="chat-header">
+            <div>
+                <h3>AI Health Chat</h3>
+                <span>Assistente virtual</span>
+            </div>
+            <button id="chat-close" class="chat-close" type="button">×</button>
+        </div>
+
+        <div id="chat-box" class="chat-box">
+            <div class="message bot">
+                Olá! Como posso ajudar você hoje?
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input type="text" id="mensagem" placeholder="Digite sua mensagem..." autocomplete="off">
+            <button id="enviar-btn" type="button">Enviar</button>
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/home.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Health Solutions</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/aaaaa.css') }}">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h2>AI Health</h2>
+            </div>
+
+            <nav class="nav">
+                <a href="#inicio">Início</a>
+                <a href="#recursos">Recursos</a>
+                <a href="#timeline">Linha do Tempo</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header-btn">
+                <a href="{{ url_for('entrar') }}" class="btn-header">Entrar</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <img src="https://images.unsplash.com/photo-1584515933487-779824d29309" alt="Profissional da saúde atendendo idoso">
+        <div class="hero-text">
+            <h1>AI Health Solutions</h1>
+            <span>Março 2026</span>
+        </div>
+    </section>
+
+    <section id="recursos">
+        <h2 class="section-title">CRESCIMENTO DO SETOR TERCIÁRIO COM IA</h2>
+
+        <div class="cards">
+            <div class="card green">
+                <h3>Auxílio a Idosos</h3>
+                <p>Acompanhamento preventivo da saúde e do bem-estar emocional.</p>
+            </div>
+
+            <div class="card purple">
+                <h3>Cuidado Personalizado</h3>
+                <p>Soluções adaptadas às necessidades individuais de cada usuário.</p>
+            </div>
+
+            <div class="card blue">
+                <h3>Maior Acessibilidade</h3>
+                <p>Mais facilidade de uso para idosos, cuidadores e familiares.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <ul>
+            <li>Interface simples e intuitiva</li>
+            <li>Suporte 24 horas para cuidadores</li>
+            <li>Atualizações constantes sobre saúde e bem-estar</li>
+        </ul>
+
+        <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289" alt="Idosa utilizando tecnologia com apoio">
+    </section>
+
+    <section class="timeline" id="timeline">
+        <h2 class="section-title">LINHA DO TEMPO</h2>
+
+        <div class="timeline-steps">
+            <div class="step">Conceito</div>
+            <div class="step">Desenvolvimento</div>
+            <div class="step">Testes</div>
+            <div class="step">Feedback</div>
+            <div class="step">Lançamento</div>
+        </div>
+    </section>
+
+    <section class="resources">
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786" alt="Equipe discutindo soluções em saúde">
+
+        <ul>
+            <li>Programas de capacitação</li>
+            <li>Redes de apoio locais</li>
+            <li>Guias tecnológicos para cuidadores</li>
+        </ul>
+    </section>
+
+    <section class="next">
+        <h2 class="section-title">PASSOS IMPORTANTES</h2>
+
+        <div class="objetivos">
+            <div class="box">Ajudar no bem-estar dos idosos</div>
+            <div class="box">Estimular a comunicação e a interação social</div>
+            <div class="box">Apoiar idosos com doenças neurológicas</div>
+            <div class="box">Oferecer suporte aos familiares</div>
+            <div class="box">Ampliar o conhecimento nessa área</div>
+        </div>
+    </section>
+
+    <section class="contact" id="contato">
+        <h2>Fale Conosco</h2>
+        <p>Entre em contato para tirar dúvidas e receber suporte.</p>
+    </section>
+
+    <footer class="footer">
+        <p>Email: vveio@gmail.com</p>
+        <p>Telefone: (19) 98120-8851</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webcam | AI Health</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/webcam.css') }}">
+</head>
+<body>
+
+    <header>
+        <div class="logo">AI Health</div>
+        <nav>
+            <a href="{{ url_for('index') }}" class="btn-header">Início</a>
+            <a href="{{ url_for('logout') }}" class="btn-header logout">Sair</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Webcam</h1>
+        <p class="subtitulo">Monitoramento automático de expressão facial</p>
+
+        <video id="video" autoplay playsinline></video>
+
+        <div class="buttons">
+            <button id="startBtn">Ligar Webcam</button>
+            <button id="stopBtn">Desligar</button>
+        </div>
+
+        <p id="resultado" class="resultado">Aguardando análise...</p>
+
+        <canvas id="canvas" style="display: none;"></canvas>
+
+        <div class="preview-box">
+            <h3>Última captura</h3>
+            <img id="photo" alt="Foto capturada">
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/webcam.js') }}"></script>
+
+</body>
+</html>
